@@ -22,8 +22,7 @@ Make your workflow faster, smarter, and more productive.
 
 ## 🚀 Download
 
-**[Download the latest version of ShortcutDeck](https://github.com/QuantumVoid1/ShortcutDeck/releases/latest)**
-
+[⬇️ Download ShortcutDeck for Windows](https://github.com/QuantumVoid1/ShortcutDeck/releases/latest/download/ShortcutDeck-Windows.zip)
 ### Installation
 
 1. Download `ShortcutDeck-Windows.zip` from the latest release.
